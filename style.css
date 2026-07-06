@@ -643,26 +643,77 @@ body.light-mode footer{
    RESPONSIVE
 ========================== */
 
-@media(max-width:900px){
+.menu-toggle{
+    display:none;
+}
+
+@media (max-width:900px){
+
+    .menu-toggle{
+        display:block;
+        font-size:28px;
+        color:#fff;
+        cursor:pointer;
+    }
+
+    header{
+        position:fixed;
+        width:100%;
+    }
 
     .navbar{
-        flex-direction:column;
-        height:auto;
-        padding:20px 0;
+        width:95%;
+        height:70px;
+        margin:auto;
+        padding:0;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        position:relative;
+    }
+
+    .logo{
+        font-size:22px;
+    }
+
+    #theme-toggle{
+        width:40px;
+        height:40px;
+        font-size:18px;
     }
 
     .nav-links{
-        flex-wrap:wrap;
-        justify-content:center;
-        margin:20px 0;
-        gap:18px;
+        position:absolute;
+        top:70px;
+        left:-100%;
+        width:100%;
+        background:#10263d;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:20px;
+        padding:20px 0;
+        list-style:none;
+        transition:.3s;
+        z-index:999;
+    }
+
+    .nav-links.active{
+        left:0;
+    }
+
+    .nav-links a{
+        color:#fff;
+        font-size:17px;
     }
 
     .hero{
         flex-direction:column-reverse;
+        justify-content:center;
         text-align:center;
-        gap:40px;
-        padding-top:150px;
+        padding-top:120px;
+        gap:35px;
+        min-height:auto;
     }
 
     .hero-left,
@@ -670,24 +721,84 @@ body.light-mode footer{
         width:100%;
     }
 
+    .hero-right img{
+        width:230px;
+        height:230px;
+    }
+
     .hero-left h1{
-        font-size:46px;
+        font-size:40px;
     }
 
     .hero-left h2{
-        font-size:26px;
+        font-size:24px;
     }
 
-    .hero-right img{
-        width:260px;
-        height:260px;
+    .hero-left h3{
+        font-size:22px;
+    }
+
+    .hero-left p{
+        font-size:16px;
+        line-height:1.8;
+        color:#4b5563;
     }
 
     .hero-btn{
         justify-content:center;
         flex-wrap:wrap;
+        gap:15px;
+    }
+
+    .btn,
+    .btn2{
+        width:200px;
+        text-align:center;
+    }
+
+    .about,
+    .skills,
+    .education,
+    .projects,
+    .experience,
+    .certificates,
+    .contact{
+        width:95%;
+        margin:70px auto;
+    }
+
+    .about-card,
+    .education-card,
+    .experience-card,
+    .contact form{
+        padding:25px;
+    }
+
+    .skills-container,
+    .projects-container,
+    .education-container,
+    .certificate-container{
+        grid-template-columns:1fr;
+    }
+
+    .project-card img,
+    .certificate-card img{
+        height:200px;
+    }
+
+    .social-icons{
+        flex-wrap:wrap;
+    }
+
+    footer{
+        font-size:14px;
+        padding:20px;
     }
 }
+
+
+
+
 /* ==========================
    DARK MODE
 ========================== */

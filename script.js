@@ -144,3 +144,9 @@ themeToggle.addEventListener("click",()=>{
     }
 
 });
+const menuToggle = document.querySelector(".menu-toggle");
+const mobileMenu = document.querySelector("#navLinks");
+
+menuToggle.addEventListener("click", () => {
+    mobileMenu.classList.toggle("active");
+});
