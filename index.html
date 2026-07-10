@@ -16,7 +16,7 @@
 
 <body>
 
-    <body>
+    
 
     <!-- ================= NAVBAR ================= -->
 
@@ -62,20 +62,20 @@
 
             <h1>Deepshikha Sajankar</h1>
 
-            <h2>Java Developer | Frontend Developer</h2>
+            <h2>Frontend Developer | Java Enthusiast</h2>
 
-            <p>
+            
 
-               <p>
+               
                   <p>
                          I am a passionate Full Stack Developer specializing in building modern,
                          responsive and user-friendly web applications.
                          I enjoy learning new technologies, solving real-world problems and
                          creating impactful digital solutions.
-           </p>
-       </p>
+                  </p>
+       
 
-            </p>
+            
 
             <div class="hero-btn">
 
@@ -101,9 +101,9 @@
 
     <!-- ================= ABOUT ================= -->
 
-    <section id="about" class="about">
+    <section id="about" class="about hidden">
 
-        <h2>About Me</h2>
+        <h2>👋 About Me</h2>
 
         <div class="about-container">
 
@@ -139,9 +139,9 @@
     </section>
               <!-- ================= SKILLS ================= -->
 
-<section id="skills" class="skills">
+          <section id="skills" class="skills hidden">
 
-    <h2>My Skills</h2>
+    <h2>💻 Technical Skills</h2>
 
     <div class="skills-container">
 
@@ -190,10 +190,9 @@
 </section>
 
 <!-- ================= EDUCATION ================= -->
+           <section id="education" class="education hidden">
 
-<section id="education" class="education">
-
-    <h2>Education</h2>
+    <h2> 🎓 Academic Milestones</h2>
 
     <div class="education-container">
 
@@ -221,10 +220,9 @@
 
 <!-- ================= PROJECTS ================= -->
 <!-- ================= PROJECTS ================= -->
+ <section id="projects" class="projects hidden">
 
-<section id="projects" class="projects">
-
-    <h2>My Projects</h2>
+    <h2>🚀 Featured Projects</h2>
 
     <div class="projects-container">
 
@@ -298,20 +296,22 @@
 </section>
            <!-- ================= EXPERIENCE ================= -->
 
-<section id="experience" class="experience">
+<section id="experience" class="experience hidden">
 
-    <h2>Experience</h2>
+    <h2>💼 Professional Experience</h2>
 
     <div class="experience-card">
 
-        <h3>Frontend Development Intern</h3>
+        <p>Frontend Development Intern</p>
 
-        <h3>TechHackno</h4>
+        <p>AMDOX JAVA Intern</p>
 
-        <h3>
-            Learned HTML, CSS, JavaScript and developed responsive web pages.
-            Worked on real-world frontend projects and improved problem-solving skills.
-        <h3>
+        
+        <p>
+                  Learned HTML, CSS, JavaScript and developed responsive web pages.
+                  Worked on real-world frontend projects and improved problem-solving skills.
+        </p>
+        
 
     </div>
 
@@ -319,9 +319,9 @@
 
 <!-- ================= CERTIFICATES ================= -->
 
-<section id="certificates" class="certificates">
+<section id="certificates" class="certificates hidden">
 
-    <h2>Certificates</h2>
+    <h2>📜 Certifications</h2>
 
     <div class="certificate-container">
 
@@ -353,17 +353,17 @@
 
 <!-- ================= CONTACT ================= -->
 
-<section id="contact" class="contact">
+<section id="contact" class="contact hidden">
 
-    <h2>Contact Me</h2>
+    <h2>📩 Get In Touch</h2>
 
-    <form>
+    <form id="contact-form">
 
-        <input type="text" placeholder="Your Name" required>
+        <input type="text" name="name" placeholder="Your Name" required>
+         
+        <input type="email" name="email" placeholder="Your Email" required>
 
-        <input type="email" placeholder="Your Email" required>
-
-        <textarea rows="6" placeholder="Your Message"></textarea>
+        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
 
         <button type="submit">
             Send Message
@@ -400,7 +400,9 @@
 
 </footer>
 
+     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="script.js"></script>
+    
 
 </body>
 

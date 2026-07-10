@@ -74,18 +74,7 @@ revealElements.forEach(element => {
 window.addEventListener("scroll", reveal);
 window.addEventListener("load", reveal);
 
-// Contact Form
-const form = document.querySelector("form");
 
-form.addEventListener("submit", function(e){
-
-    e.preventDefault();
-
-    alert("Message Sent Successfully!");
-
-    form.reset();
-
-});
 
 // Button Hover
 const buttons = document.querySelectorAll(".btn,.btn2,.project-btn");
@@ -149,4 +138,58 @@ const mobileMenu = document.querySelector("#navLinks");
 
 menuToggle.addEventListener("click", () => {
     mobileMenu.classList.toggle("active");
+});
+/* ==========================
+   SCROLL ANIMATION
+========================== */
+
+const hiddenElements = document.querySelectorAll(".hidden");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+},{
+    threshold:0.15
+});
+
+hiddenElements.forEach((el)=>{
+    observer.observe(el);
+});
+
+// ===============================
+// EMAILJS CONTACT FORM
+// ===============================
+
+emailjs.init({
+    publicKey:"okjhhhUvfxXtOWxnx",
+});
+
+const contactForm = document.getElementById("contact-form");
+
+contactForm.addEventListener("submit", function (e) {
+
+    e.preventDefault();
+
+    emailjs.sendForm(
+        "service_nj8wd5d",
+        "template_q1y0yn3",
+        this
+    )
+    .then(function () {
+
+        alert("✅ Message Sent Successfully!");
+
+        contactForm.reset();
+
+    })
+    .catch(function (error) {
+
+    console.log("FULL ERROR:", error);
+
+    alert(error.text || JSON.stringify(error));
+
+});
 });
